@@ -1,0 +1,533 @@
+{
+  "header": {
+    "search": {
+      "placeholder": "Bildiriş gözlemek..."
+    },
+    "auth": {
+      "login": "Ulgama giriş",
+      "register": "Agza bol",
+      "settings": "Sazlamalar",
+      "profile": "Profil",
+      "logout": "Ulgamdan çykmak",
+      "user": "Ulanyjy"
+    },
+    "nav": {
+      "cars": "Awtomobiller",
+      "carsDesc": "Ähli täze we ulanylan awtomobiller",
+      "special": "Ýörite tehnika",
+      "specialDesc": "Gurluşyk we oba hojalyk enjamlary",
+      "parts": "Awto bölekleri",
+      "partsDesc": "Original we analog awto bölekleri",
+      "ads": "Bildirişler",
+      "adsDesc": "Business profile maglumatlary",
+      "sellers": "Satyjylar",
+      "sellersDesc": "Ygtybarly dilerler we barlanan hususy satyjylar bilen aragatnaşyk saklaň.",
+      "news": "Habarlar",
+      "newsDesc": "Täzelikleri we habarlar"
+    },
+    "language": "Türkmen",
+    "location": {
+      "title": "Saýlanan şäher",
+      "ashgabat": "Aşgabat",
+      "arkadag": "Arkadag",
+      "ahal": "Ahal welaýaty",
+      "balkan": "Balkan welaýaty",
+      "mary": "Mary welaýaty",
+      "lebap": "Lebap welaýaty",
+      "dashoguz": "Daşoguz welaýaty"
+    },
+    "mega_menu": {
+      "cars": {
+        "title": "Awtomobiller",
+        "white_colors": "Ak we açyk reňkler",
+        "vip": "VIP Awtomobiller",
+        "new_cars": "Täze ýeňil awtomobiller",
+        "credit": "Kredit boýunça arzan",
+        "suv": "Çol we krossower",
+        "trucks": "Ýük awtomobilleri",
+        "construction": "Gurluşyk we oba hojalyk tehnikasy",
+        "motorcycles": "Motosikller"
+      },
+      "spestehnika": {
+        "trucks": "Ýük awtomobilleri",
+        "tractors": "Sedyel tçagç",
+        "agricultural": "Oba hojalyk tehnikasy",
+        "trailers": "Tirkegler we ýarym tirkegler",
+        "construction_equipment": "Gurluşyk tehnikasy",
+        "forklifts": "Awtobaglaýjylar",
+        "cranes": "Awtokranlar",
+        "excavators": "Ekskawatorlar",
+        "bulldozers": "Buldozerler",
+        "municipal": "Kommunal tehnika"
+      },
+      "parts": {
+        "title": "Hyzmatlar",
+        "engine": "Dwigatelleriň hyzmaty we bejergisi",
+        "gearbox": "Geçiriş gutusynyň bejergisi",
+        "body": "Kuzow bejergisi",
+        "chassis": "Ýöriş bölegi, balansirleme, razwal",
+        "electrics": "Maşynlarda elektrik bejergisi",
+        "diagnostics": "Kompýuter diagnostikasy",
+        "restoration": "Awtoulaglary we zapas çäkleri restawrasiýa",
+        "other": "Beýleki",
+        "tools": {
+          "title": "Awtogurallar",
+          "tools": "Awtogurallar",
+          "batteries": "Akkumulýatorlar",
+          "accessories": "Aksesuarlar"
+        },
+        "parts": {
+          "title": "Zapas çäkler",
+          "parts": "Zapas çäkler",
+          "wheels": "Tegirmenler",
+          "oils": "Ýaglar we awtohimiýa"
+        }
+      },
+      "others": {
+        "real_estate": {
+          "title": "Gozgalmaýan emläk",
+          "sale": "Kwartir we jaý satuwy",
+          "rent_room": "Otag, kwartira kärendesi",
+          "rent_office": "Ofis kärendesi",
+          "demand_rent": "Otag kärendesine isleg"
+        },
+        "children": {
+          "title": "Çaga önümleri",
+          "clothes": "Eşikler",
+          "toys": "Oýunjaklar",
+          "strollers": "Araba we ýöreýjiler",
+          "furniture": "Çaga mebelleri"
+        },
+        "photo_video": {
+          "title": "Foto we wideo",
+          "cameras": "Fotoaparatlar",
+          "video_cameras": "Wideokameralar",
+          "surveillance": "Wideogözegçilik",
+          "tripods": "Ştapler we stabilizatorlar"
+        },
+        "phones": {
+          "title": "Telefonlar",
+          "phones": "Telefonlar",
+          "landline": "Stasionar telefonlar",
+          "smart_watches": "Akylly sagatlar we bilezikler",
+          "accessories": "Aksesuarlar"
+        },
+        "womens": {
+          "title": "Aýal-gyz eşikleri",
+          "shoes": "Aýakgap",
+          "fabrics": "Matalar",
+          "jewelry": "Şaý-sepler",
+          "dresses": "Köýnekler"
+        },
+        "pets": {
+          "title": "Öý haýwanlary",
+          "birds": "Guşlar",
+          "dogs": "Itler",
+          "cats": "Pişikler",
+          "products": "Haýwanlar üçin önümler"
+        },
+        "jobs": {
+          "title": "Iş",
+          "vacancies": "Wakansiýalar",
+          "resumes": "Rezýumeler"
+        },
+        "mens": {
+          "title": "Erkek eşikleri",
+          "shoes": "Aýakgap",
+          "t_shirts": "Futbolkalar we maýkalar",
+          "jackets": "Kurtkalar, pijaklar we palto",
+          "watches": "Sagatlar we aksesuarlar"
+        },
+        "computers": {
+          "title": "Kompýuter tehnikasy",
+          "laptops": "Notbuklar",
+          "computers": "Kompýuterler",
+          "monitors": "Monitorlar",
+          "keyboard": "Klawiatura we syçan"
+        },
+        "services_list": {
+          "title": "Hyzmatlar",
+          "appliances": "Öý enjamlaryny remont",
+          "computer": "Kompýuter hyzmatlary",
+          "realtor": "Riýeltor hyzmatlary",
+          "food": "Iýmit önümleri"
+        },
+        "home_office": {
+          "title": "Öý we ofis üçin",
+          "dishes": "Gap-gaç we aşhana enjamlary",
+          "lighting": "Yşyklandyryş we lýustra",
+          "furniture": "Mebel we içerki bezeg",
+          "carpets": "Halylar we tekstil"
+        },
+        "sports": {
+          "title": "Sport we dynç alyş",
+          "sports_goods": "Sport önümleri",
+          "music": "Saz we gurallar",
+          "equipment": "Sport enjamlary",
+          "bicycles": "Welosipedler, samokatlar"
+        },
+        "appliances": {
+          "title": "Öý enjamlary",
+          "refrigerators": "Sowadyjylar we doňdurylar",
+          "conditioners": "Kondisionerler we wentilýatorlar",
+          "coolers": "Kulerler we suw süzgüçleri",
+          "heaters": "Ýylytyjy enjamlary"
+        },
+        "electronics": {
+          "title": "Elektronika",
+          "tv": "Telewizorlar",
+          "home_cinema": "Öý kinoteatrlary",
+          "satellite": "Hemra antennalary we pristawkalar",
+          "speakers": "Kolonkalar we sabwuferler"
+        },
+        "lost_found": {
+          "title": "Lost & Found",
+          "lost": "Lost Items",
+          "found": "Found Items"
+        }
+      }
+    }
+  },
+  "footer": {
+    "information": {
+      "title": "MAGLUMAT",
+      "about": "Saýt barada",
+      "rules": "Düzgünler",
+      "review_rules": "Teswir ýazmak düzgünleri",
+      "advertising": "Saýtda mahabat",
+      "faq": "Soraglara jogaplar",
+      "android": "Android wersiýa",
+      "ios": "iOS wersiýa"
+    },
+    "services": {
+      "title": "DÜRLI HYMATLAR",
+      "plumbing": "Sanitar we elektrika",
+      "installation": "Gurnama we hyzmat",
+      "restoration": "Restawrasiýa",
+      "photo_video": "Foto we wideo hyzmatlary",
+      "transport": "Ulag we äkitmeler",
+      "events": "Baýramlar we çäreler",
+      "tourism": "Syýahat hyzmatlary",
+      "insurance": "Ätiýaçlandyryş hyzmatlary"
+    },
+    "auto_services": {
+      "title": "AWTOHYMATLAR / ZAPAS ÇÄKLER",
+      "repair": "Awtomobilleriň bejergisi",
+      "engine": "Dwigatelleriň hyzmaty we bejergisi",
+      "gearbox": "Geçiriş gutusynyň bejergisi",
+      "body": "Kuzow bejergisi",
+      "chassis": "Ýöriş bölegi, balansirleme, razwal",
+      "electrics": "Maşynlarda elektrik bejergisi",
+      "diagnostics": "Kompýuter diagnostikasy",
+      "restoration_auto": "Awtoulaglary we zapas çäkleri restawrasiýa"
+    },
+    "contact": {
+      "title": "GERI ARAGATNAŞYK",
+      "email1": "tmcars.supp@gmail.com",
+      "email2": "info@tmcars.info",
+      "working_hours": "Sagat 09:00 - dan 18:00 çenli",
+      "address": "A.Nyýazow şaýoly 174, Aşgabat",
+      "phone": "+993 71 92 40 39"
+    },
+    "bottom": {
+      "rights": "© 2026 TMCARS. Ähli hukuklar goralan."
+    }
+  },
+  "sidebar": {
+    "login": "Ulgama giriş",
+    "home": "Baş sahypa",
+    "cars": "Awtomobiller",
+    "auto_parts": "Ätiýaçlyk şaýlar",
+    "ads": "Bildirişler",
+    "sellers": "Satyjylar",
+    "premium": "TMCARS Premium",
+    "dark_mode": "Garaňky režim",
+    "light_mode": "Açyk režim",
+    "language": "Dil",
+    "my_profile": "Meniň profilim",
+    "chat": "Söhbet"
+  },
+  "home_page": {
+    "news": {
+      "title": "Habarlar",
+      "categories": {
+        "latest": "Soňky",
+        "politics": "Syýasat we Ykdysadyýet",
+        "culture": "Medeniýet we Jemgyýet",
+        "science": "Ylym we Tehnika",
+        "tourism": "Syýahatçylyk",
+        "sport": "Sport",
+        "incidents": "Hadysalar",
+        "all": "Ählisi"
+      },
+      "business": {
+        "title": "Biznes hasaplar"
+      }
+    }
+  },
+  "spestehnika_page": {
+    "title": "Spestehnikalar",
+    "main_page": "Baş sahypa",
+    "filter": {
+      "brand": "Marka saýlaň",
+      "model": "Model saýlaň",
+      "not_selected": "Saýlanmadyk",
+      "location": "Ýer saýlaň",
+      "color": "Reňk saýlaň",
+      "drive": "Ýetekleýji",
+      "transmission": "Geçiriş",
+      "trucks": "Ýük awtomobilleri, Sedyel tçagç",
+      "price_from": "Bahasy - dan",
+      "price_to": "Bahasy - çenli",
+      "features": {
+        "title": "Aýratynlyklar",
+        "condition": "Ulag ýagdaýy",
+        "original_paint": "Rodnoy reňk",
+        "repainted": "Reňki üýtgedilen",
+        "airbags_intact": "Airbaglar çykmadyk",
+        "accident": "Awaríýny ýagdaýda",
+        "zero_km": "Paket (sürülmedik)",
+        "no_damage": "Degim ýok",
+        "cash_payment": "Hasaçdan töleg bolýa"
+      },
+      "options": {
+        "title": "Mümkinçilikler",
+        "exchange": "Obmen",
+        "credit": "Kredit",
+        "has_vin": "VIN kody barlar",
+        "latest": "Soňky goşulanlar"
+      },
+      "search": {
+        "placeholder": "Gözleg",
+        "button": "Gözle"
+      }
+    },
+    "results": {
+      "found": "Tapylan {{count}} sany",
+      "save_search": "Ýatda sakla"
+    },
+    "sort": {
+      "title": "Tertipleşdirme:",
+      "default": "Bellenen",
+      "price_asc": "Bahasy artýan",
+      "price_desc": "Bahasy azalýan",
+      "year_desc": "Ýyly azalýan",
+      "year_asc": "Ýyly artýan"
+    },
+    "sellers": "Satyjylar"
+  },
+  "cars_page": {
+    "title": "Awtomobiller",
+    "main_page": "Baş sahypa",
+    "filter": {
+      "brand": "Marka saýlaň",
+      "model": "Model saýlaň",
+      "not_selected": "Saýlanmadyk",
+      "location": "Ýer saýlaň",
+      "color": "Reňk saýlaň",
+      "drive": "Ýetekleýji",
+      "transmission": "Geçiriş",
+      "trucks": "Ýük awtomobilleri, Sedyel tçagç",
+      "price_from": "Bahasy - dan",
+      "price_to": "Bahasy - çenli",
+      "features": {
+        "title": "Aýratynlyklar",
+        "condition": "Ulag ýagdaýy",
+        "original_paint": "Rodnoy reňk",
+        "repainted": "Reňki üýtgedilen",
+        "airbags_intact": "Airbaglar çykmadyk",
+        "accident": "Awaríýny ýagdaýda",
+        "zero_km": "Paket (sürülmedik)",
+        "no_damage": "Degim ýok",
+        "cash_payment": "Hasaçdan töleg bolýa"
+      },
+      "options": {
+        "title": "Mümkinçilikler",
+        "exchange": "Obmen",
+        "credit": "Kredit",
+        "has_vin": "VIN kody barlar",
+        "latest": "Soňky goşulanlar"
+      },
+      "search": {
+        "placeholder": "Gözleg",
+        "button": "Gözle"
+      }
+    },
+    "results": {
+      "found": "Tapylan {{count}} sany",
+      "save_search": "Ýatda sakla"
+    },
+    "sort": {
+      "title": "Tertipleşdirme:",
+      "default": "Bellenen",
+      "price_asc": "Bahasy artýan",
+      "price_desc": "Bahasy azalýan",
+      "year_desc": "Ýyly azalýan",
+      "year_asc": "Ýyly artýan"
+    },
+    "sellers": "Satyjylar"
+  },
+  "parts_page": {
+    "title": "Ätiýaçlyk şaýlar",
+    "main_page": "Baş sahypa",
+    "filter": {
+      "category": "Kategoriýa saýlaň",
+      "subcategory": "Kiçi kategoriýa saýlaň",
+      "brand": "Marka saýlaň",
+      "model": "Model saýlaň",
+      "location": "Ýer saýlaň",
+      "search": "Gözle",
+      "search_placeholder": "Zapas çäk gözlenýär..."
+    },
+    "sellers": "Satyjylar",
+    "results": {
+      "found": "Tapylan {{count}} bildirişler",
+      "save_search": "Gözlegi ýatda sakla"
+    },
+    "sort": {
+      "title": "Tertipleşdirme:",
+      "default": "Bellenen",
+      "price_asc": "Bahasy artýan",
+      "price_desc": "Bahasy azalýan"
+    }
+  },
+  "others_page": {
+    "title": "Beýleki bildirişler",
+    "main_page": "Baş sahypa",
+    "filter": {
+      "category": "Kategoriýa saýlaň",
+      "subcategory": "Kiçi kategoriýa saýlaň",
+      "location": "Ýer saýlaň",
+      "options": {
+        "has_photo": "Suratly",
+        "fresh": "Täze bildirişler"
+      },
+      "search": {
+        "title": "Gözle",
+        "search_placeholder": "Bildiriş gözlemek..."
+      }
+    },
+    "sellers": "Satyjylar",
+    "results": {
+      "found": "Tapylan {{count}} bildirişler",
+      "save_search": "Gözlegi ýatda sakla"
+    },
+    "sort": {
+      "title": "Tertipleşdirme:",
+      "default": "Bellenen",
+      "price_asc": "Bahasy artýan",
+      "price_desc": "Bahasy azalýan"
+    }
+  },
+  "news_page": {
+    "title": "Täzelikler",
+    "categories-title": "Kategoriýa",
+    "tags-title": "Tegler",
+    "popular-title": "Köp okalýanlar"
+  },
+  "business-categories_page": {
+    "title": "Satyjylar, dükanlar, hyzmatlar",
+    "categories": {
+      "cars": "Awtomobiller",
+      "auto_parts": "Awtouzapçäkle",
+      "markets": "Marketler",
+      "restaurants": "Restoranlar, iýmit eltip berme",
+      "real_estate": "Gozgalmaýan emläk",
+      "holidays": "Baýramlar, sowgatlar",
+      "electronics": "Elektronika",
+      "appliances": "Öý enjamlary",
+      "children": "Çaga önümleri",
+      "beauty": "Gözellik, şaý-sepler, aksesuarlar",
+      "mens_clothing": "Erkek eşikleri we aksesuarlar",
+      "construction": "Gurluşyk işleri, sanitar, remont",
+      "furniture": "Mebel, halylar, öý üçin önümler",
+      "installation": "Gurnama, äkitme, arassalamak",
+      "services": "Iş, poligrafiýa, terjime, okuw, hukuk hyzmatlary",
+      "business": "Biznes, önümçilik, oba hojalygy"
+    }
+  },
+  "business-profile_page": {
+    "ads_tab": "Bildirişler",
+    "desc_tab": "Düşündiriş we habarlaşmak",
+    "gallery_tab": "Galereýa",
+    "all_ads_title": "Ähli bildirişler",
+    "no_ads": "Hiç bildiriş ýok"
+  },
+  "detail_pages": {
+    "similar_sellers_title": "Meňzeş satyjylar",
+    "similar_products_title": "Meňzeş awtomobiller",
+    "recommendations_title": "Maslahatlar",
+    "cars": {
+      "specs": {
+        "title": "Aýratynlyklar",
+        "brand_model": "Marka we model",
+        "year": "Ýyl",
+        "body": "Kuzow",
+        "engine": "Dwigatel",
+        "transmission": "Geçiriş",
+        "color": "Reňk",
+        "credit": "Kredit",
+        "exchange": "Alyş-çalyş",
+        "location": "Ýer",
+        "phone": "Telefon belgi",
+        "phone_label": "Görkez"
+      }
+    },
+    "parts": {
+      "specs": {
+        "title": "Aýratynlyklar",
+        "brand": "Marka",
+        "type": "Görnüşi",
+        "condition": "Ýagdaýy",
+        "category": "Kategoriýa",
+        "price": "Bahasy",
+        "location": "Ýer",
+        "phone": "Telefon belgi",
+        "phone_label": "Görkez"
+      }
+    }
+  },
+  "profile_page": {
+    "common": {
+      "my_profile": "Meniň profilim",
+      "add_car": "Awtomobil goş",
+      "add_part": "Zapas çäk goş",
+      "no_ads": "Siziň awtomobil satuw bildirişiňiz ýok",
+      "add_ad_hint": "Eger awtomobiliňizi satmak üçin bildiriş goýmak isleseňiz, 'Awtomobil goş' düwmesini ulanyň. Ozal TMCARS Ulanyş Şertlerini okamagy maslahat berýäris.",
+      "agreement": "Ulanyş Şertleri",
+      "add_car_button": "Awtomobil goş",
+      "my_ads_title": "Meniň bildirişlerim",
+      "no_parts": "Siziň awtozapas çäk bildirişiňiz ýok",
+      "add_part_hint": "Eger awtozapas çägiňizi satmak üçin bildiriş goýmak isleseňiz, 'Zapas çäk goş' düwmesini ulanyň."
+    },
+    "nav": {
+      "my_cars": "Meniň awtomobillerim",
+      "my_parts": "Meniň awtozapas çäklerim",
+      "my_ads": "Meniň bildirişlerim",
+      "favorites": "Saýlananlar",
+      "logout": "Çykyş"
+    }
+  },
+  "login_page": {
+    "breadcrumb": {
+      "home": "Baş sahypa",
+      "login": "Ulgama giriş"
+    },
+    "login_form": {
+      "title": "Ulgama giriş",
+      "phone_or_email": "Telefon ýa-da e-poçta",
+      "phone_placeholder": "+99365999990",
+      "email_placeholder": "email@salgynyz.tm",
+      "login_button": "Giriş",
+      "agreement": "Ulgama girmek bilen TMCARS Ulanyş Şertlerini okandygymy we kabul edendigimi tassyklaýaryn.",
+      "forgot_password": "Açarsözi ýatdan çykardyňyzmy?",
+      "register": "Agza bol"
+    },
+    "errors": {
+      "invalid_phone": "Telefon belgi dogry däl",
+      "invalid_email": "E-poçta dogry däl",
+      "required": "Bu meýdan hökmany",
+      "login_failed": "Giriş baş tutmady. Telefon/e-poçta ýa-da açarsözi barlaň."
+    }
+  }
+}

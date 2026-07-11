@@ -1,0 +1,533 @@
+{
+  "header": {
+    "search": {
+      "placeholder": "Search ads..."
+    },
+    "auth": {
+      "login": "Sign In",
+      "register": "Register",
+      "settings": "Settings",
+      "profile": "Profile",
+      "logout": "Log Out",
+      "user": "User"
+    },
+    "nav": {
+      "cars": "Cars",
+      "carsDesc": "All new and used vehicles",
+      "special": "Special Equipment",
+      "specialDesc": "Construction and agricultural machinery",
+      "parts": "Auto Parts",
+      "partsDesc": "OEM and aftermarket parts",
+      "ads": "Classifieds",
+      "adsDesc": "Vehicle and parts listings",
+      "sellers": "Sellers",
+      "sellersDesc": "Connect with trusted dealerships and verified private sellers.",
+      "news": "News",
+      "newsDesc": "Auto industry news and updates"
+    },
+    "language": "English",
+    "location": {
+      "title": "Select City",
+      "ashgabat": "Ashgabat",
+      "arkadag": "Arkadag",
+      "ahal": "Ahal Province",
+      "balkan": "Balkan Province",
+      "mary": "Mary Province",
+      "lebap": "Lebap Province",
+      "dashoguz": "Dashoguz Province"
+    },
+    "mega_menu": {
+      "cars": {
+        "title": "Automobiles",
+        "white_colors": "White & Light Colors",
+        "vip": "VIP Cars",
+        "new_cars": "New Passenger Cars",
+        "credit": "Affordable on Credit",
+        "suv": "SUVs & Crossovers",
+        "trucks": "Trucks",
+        "construction": "Construction & Agricultural Machinery",
+        "motorcycles": "Motorcycles"
+      },
+      "spestehnika": {
+        "trucks": "Trucks",
+        "tractors": "Semi-Trucks",
+        "agricultural": "Agricultural Machinery",
+        "trailers": "Trailers & Semi-Trailers",
+        "construction_equipment": "Construction Equipment",
+        "forklifts": "Forklifts",
+        "cranes": "Cranes",
+        "excavators": "Excavators",
+        "bulldozers": "Bulldozers",
+        "municipal": "Municipal Equipment"
+      },
+      "parts": {
+        "title": "Services",
+        "engine": "Engine Service & Repair",
+        "gearbox": "Transmission Repair",
+        "body": "Body Repair",
+        "chassis": "Chassis, Balancing, Alignment",
+        "electrics": "Automotive Electrical Repair",
+        "diagnostics": "Computer Diagnostics",
+        "restoration": "Auto Restoration & Parts",
+        "other": "Other",
+        "tools": {
+          "title": "Auto Tools",
+          "tools": "Auto Tools",
+          "batteries": "Batteries",
+          "accessories": "Accessories"
+        },
+        "parts": {
+          "title": "Spare Parts",
+          "parts": "Spare Parts",
+          "wheels": "Wheels",
+          "oils": "Oils & Auto Chemicals"
+        }
+      },
+      "others": {
+        "real_estate": {
+          "title": "Real Estate",
+          "sale": "Sale of Apartments & Houses",
+          "rent_room": "Room & Apartment Rental",
+          "rent_office": "Office Rental",
+          "demand_rent": "Demand for Room Rental"
+        },
+        "children": {
+          "title": "Children's Goods",
+          "clothes": "Clothing",
+          "toys": "Toys",
+          "strollers": "Strollers & Walkers",
+          "furniture": "Children's Furniture"
+        },
+        "photo_video": {
+          "title": "Photo & Video",
+          "cameras": "Cameras",
+          "video_cameras": "Video Cameras",
+          "surveillance": "Video Surveillance",
+          "tripods": "Tripods & Stabilizers"
+        },
+        "phones": {
+          "title": "Phones",
+          "phones": "Phones",
+          "landline": "Landline Phones",
+          "smart_watches": "Smartwatches & Bracelets",
+          "accessories": "Accessories"
+        },
+        "womens": {
+          "title": "Women's Clothing",
+          "shoes": "Shoes",
+          "fabrics": "Fabrics",
+          "jewelry": "Jewelry",
+          "dresses": "Dresses"
+        },
+        "pets": {
+          "title": "Pets",
+          "birds": "Birds",
+          "dogs": "Dogs",
+          "cats": "Cats",
+          "products": "Pet Products"
+        },
+        "jobs": {
+          "title": "Jobs",
+          "vacancies": "Vacancies",
+          "resumes": "Resumes"
+        },
+        "mens": {
+          "title": "Men's Clothing",
+          "shoes": "Shoes",
+          "t_shirts": "T-Shirts & Tank Tops",
+          "jackets": "Jackets, Blazers & Coats",
+          "watches": "Watches & Accessories"
+        },
+        "computers": {
+          "title": "Computer Hardware",
+          "laptops": "Laptops",
+          "computers": "Computers",
+          "monitors": "Monitors",
+          "keyboard": "Keyboard & Mouse"
+        },
+        "services_list": {
+          "title": "Services",
+          "appliances": "Appliance Repair",
+          "computer": "Computer Services",
+          "realtor": "Realtor Services",
+          "food": "Food Products"
+        },
+        "home_office": {
+          "title": "Home & Office",
+          "dishes": "Dishes & Kitchenware",
+          "lighting": "Lighting & Chandeliers",
+          "furniture": "Furniture & Interior",
+          "carpets": "Carpets & Textiles"
+        },
+        "sports": {
+          "title": "Sports & Leisure",
+          "sports_goods": "Sports Goods",
+          "music": "Music & Instruments",
+          "equipment": "Sports Equipment",
+          "bicycles": "Bicycles, Scooters"
+        },
+        "appliances": {
+          "title": "Home Appliances",
+          "refrigerators": "Refrigerators & Freezers",
+          "conditioners": "Air Conditioners & Fans",
+          "coolers": "Coolers & Water Filters",
+          "heaters": "Heating Devices"
+        },
+        "electronics": {
+          "title": "Electronics",
+          "tv": "TVs",
+          "home_cinema": "Home Theaters",
+          "satellite": "Satellite Antennas & Receivers",
+          "speakers": "Speakers & Subwoofers"
+        },
+        "lost_found": {
+          "title": "Lost & Found",
+          "lost": "Lost Items",
+          "found": "Found Items"
+        }
+      }
+    }
+  },
+  "footer": {
+    "information": {
+      "title": "INFORMATION",
+      "about": "About Us",
+      "rules": "Rules",
+      "review_rules": "Review Publication Rules",
+      "advertising": "Advertising on Site",
+      "faq": "FAQ",
+      "android": "Android Version",
+      "ios": "iOS Version"
+    },
+    "services": {
+      "title": "VARIOUS SERVICES",
+      "plumbing": "Plumbing & Electrical",
+      "installation": "Installation & Maintenance",
+      "restoration": "Restoration",
+      "photo_video": "Photo & Video Services",
+      "transport": "Transport & Logistics",
+      "events": "Events & Celebrations",
+      "tourism": "Tourism Services",
+      "insurance": "Insurance Services"
+    },
+    "auto_services": {
+      "title": "AUTO SERVICES / PARTS",
+      "repair": "Car Repair",
+      "engine": "Engine Service & Repair",
+      "gearbox": "Transmission Repair",
+      "body": "Body Repair",
+      "chassis": "Chassis, Balancing, Alignment",
+      "electrics": "Automotive Electrical Repair",
+      "diagnostics": "Computer Diagnostics",
+      "restoration_auto": "Auto Restoration & Parts"
+    },
+    "contact": {
+      "title": "CONTACT US",
+      "email1": "tmcars.supp@gmail.com",
+      "email2": "info@tmcars.info",
+      "working_hours": "Working Hours: 09:00 - 18:00",
+      "address": "A.Nyýazow Street 174, Ashgabat",
+      "phone": "+993 71 92 40 39"
+    },
+    "bottom": {
+      "rights": "© 2026 TMCARS. All rights reserved."
+    }
+  },
+  "sidebar": {
+    "login": "Sign In",
+    "home": "Home",
+    "cars": "Cars",
+    "auto_parts": "Auto Parts",
+    "ads": "Ads",
+    "sellers": "Sellers",
+    "premium": "TMCARS Premium",
+    "dark_mode": "Dark Mode",
+    "light_mode": "Light Mode",
+    "language": "Language",
+    "my_profile": "My Profile",
+    "chat": "Chat"
+  },
+  "home_page": {
+    "news": {
+      "title": "News",
+      "categories": {
+        "latest": "Latest",
+        "politics": "Politics & Economy",
+        "culture": "Culture & Society",
+        "science": "Science & Technology",
+        "tourism": "Tourism",
+        "sport": "Sports",
+        "incidents": "Incidents",
+        "all": "All"
+      },
+      "business": {
+        "title": "Business Accounts"
+      }
+    }
+  },
+  "spestehnika_page": {
+    "title": "Vehicles",
+    "main_page": "Home page",
+    "filter": {
+      "brand": "Select Brand",
+      "model": "Select Model",
+      "not_selected": "Not Selected",
+      "location": "Select Location",
+      "color": "Select Color",
+      "drive": "Drive",
+      "transmission": "Transmission",
+      "trucks": "Trucks, Semi-Trucks",
+      "price_from": "Price From",
+      "price_to": "Price To",
+      "features": {
+        "title": "Features",
+        "condition": "Vehicle Condition",
+        "original_paint": "Original Paint",
+        "repainted": "Repainted",
+        "airbags_intact": "Airbags Not Deployed",
+        "accident": "Accident History",
+        "zero_km": "Zero KM (New)",
+        "no_damage": "No Damage",
+        "cash_payment": "Cash Payment Available"
+      },
+      "options": {
+        "title": "Options",
+        "exchange": "Exchange",
+        "credit": "Credit",
+        "has_vin": "Has VIN Code",
+        "latest": "Latest Ads"
+      },
+      "search": {
+        "placeholder": "Search",
+        "button": "Search"
+      }
+    },
+    "results": {
+      "found": "Ads {{count}} Found",
+      "save_search": "Save Search"
+    },
+    "sort": {
+      "title": "Sort:",
+      "default": "Default",
+      "price_asc": "Price Low to High",
+      "price_desc": "Price High to Low",
+      "year_desc": "Year New to Old",
+      "year_asc": "Year Old to New"
+    },
+    "sellers": "Sellers"
+  },
+  "cars_page": {
+    "title": "Cars",
+    "main_page": "Home page",
+    "filter": {
+      "brand": "Select Brand",
+      "model": "Select Model",
+      "not_selected": "Not Selected",
+      "location": "Select Location",
+      "color": "Select Color",
+      "drive": "Drive",
+      "transmission": "Transmission",
+      "trucks": "Trucks, Semi-Trucks",
+      "price_from": "Price From",
+      "price_to": "Price To",
+      "features": {
+        "title": "Features",
+        "condition": "Vehicle Condition",
+        "original_paint": "Original Paint",
+        "repainted": "Repainted",
+        "airbags_intact": "Airbags Not Deployed",
+        "accident": "Accident History",
+        "zero_km": "Zero KM (New)",
+        "no_damage": "No Damage",
+        "cash_payment": "Cash Payment Available"
+      },
+      "options": {
+        "title": "Options",
+        "exchange": "Exchange",
+        "credit": "Credit",
+        "has_vin": "Has VIN Code",
+        "latest": "Latest Ads"
+      },
+      "search": {
+        "placeholder": "Search",
+        "button": "Search"
+      }
+    },
+    "results": {
+      "found": "Ads {{count}} Found",
+      "save_search": "Save Search"
+    },
+    "sort": {
+      "title": "Sort:",
+      "default": "Default",
+      "price_asc": "Price Low to High",
+      "price_desc": "Price High to Low",
+      "year_desc": "Year New to Old",
+      "year_asc": "Year Old to New"
+    },
+    "sellers": "Sellers"
+  },
+  "parts_page": {
+    "title": "Spare Parts",
+    "main_page": "Home page",
+    "filter": {
+      "category": "Select Category",
+      "subcategory": "Select Subcategory",
+      "brand": "Select Brand",
+      "model": "Select Model",
+      "location": "Select Location",
+      "search": "Search",
+      "search_placeholder": "Search spare parts..."
+    },
+    "sellers": "Sellers",
+    "results": {
+      "found": "Ads {{count}} Found",
+      "save_search": "Save Search"
+    },
+    "sort": {
+      "title": "Sort:",
+      "default": "Default",
+      "price_asc": "Price Low to High",
+      "price_desc": "Price High to Low"
+    }
+  },
+  "others_page": {
+    "title": "Other Ads",
+    "main_page": "Home page",
+    "filter": {
+      "category": "Select Category",
+      "subcategory": "Select Subcategory",
+      "location": "Select Location",
+      "options": {
+        "has_photo": "Has Photo",
+        "fresh": "Fresh Ads"
+      },
+      "search": {
+        "title": "Search",
+        "search_placeholder": "Search ads..."
+      }
+    },
+    "sellers": "Sellers",
+    "results": {
+      "found": "Ads {{count}} Found",
+      "save_search": "Save Search"
+    },
+    "sort": {
+      "title": "Sort:",
+      "default": "Default",
+      "price_asc": "Price Low to High",
+      "price_desc": "Price High to Low"
+    }
+  },
+  "news_page": {
+    "title": "News",
+    "categories-title": "Category",
+    "tags-title": "Tags",
+    "popular-title": "Most Viewed"
+  },
+  "business-categories_page": {
+    "title": "Продавцы, магазины, услуги",
+    "categories": {
+      "cars": "Автомобили",
+      "auto_parts": "Автозапчасти",
+      "markets": "Маркеты",
+      "restaurants": "Рестораны, доставка еды",
+      "real_estate": "Недвижимость",
+      "holidays": "Праздники, подарки",
+      "electronics": "Электроника",
+      "appliances": "Бытовая техника",
+      "children": "Детские товары",
+      "beauty": "Красота, ювелирные изделия, аксессуары",
+      "mens_clothing": "Мужская одежда и аксессуары",
+      "construction": "Строительные работы, сантехника, ремонт",
+      "furniture": "Мебель, ковры, товары для дома",
+      "installation": "Установка, перевозка, уборка",
+      "services": "Работа, полиграфия, перевод, обучение, юрид. услуги",
+      "business": "Бизнес, производство, сельское хозяйство"
+    }
+  },
+  "business-profile_page": {
+    "ads_tab": "Объявления",
+    "desc_tab": "Описание и контакты",
+    "gallery_tab": "Галерея",
+    "all_ads_title": "Все объявления",
+    "no_ads": "Нет объявлений"
+  },
+  "detail_pages": {
+    "similar_sellers_title": "Similar Sellers",
+    "similar_products_title": "Similar Cars",
+    "recommendations_title": "Recommendations",
+    "cars": {
+      "specs": {
+        "title": "Specifications",
+        "brand_model": "Brand & Model",
+        "year": "Year",
+        "body": "Body Type",
+        "engine": "Engine",
+        "transmission": "Transmission",
+        "color": "Color",
+        "credit": "Credit",
+        "exchange": "Exchange",
+        "location": "Location",
+        "phone": "Phone Number",
+        "phone_label": "Show"
+      }
+    },
+    "parts": {
+      "specs": {
+        "title": "Specifications",
+        "brand": "Brand",
+        "type": "Type",
+        "condition": "Condition",
+        "category": "Category",
+        "price": "Price",
+        "location": "Location",
+        "phone": "Phone Number",
+        "phone_label": "Show"
+      }
+    }
+  },
+  "profile_page": {
+    "common": {
+      "my_profile": "My Profile",
+      "add_car": "Add Car",
+      "add_part": "Add Part",
+      "no_ads": "You don't have any car sale ads yet",
+      "add_ad_hint": "If you want to post a car sale ad on our site, use the 'Add Car' button. We recommend reading the TMCARS User Agreement first.",
+      "agreement": "User Agreement",
+      "add_car_button": "Add Car",
+      "my_ads_title": "My Ads",
+      "no_parts": "You don't have any auto parts sale ads yet",
+      "add_part_hint": "If you want to post an auto parts sale ad on our site, use the 'Add Part' button."
+    },
+    "nav": {
+      "my_cars": "My Cars",
+      "my_parts": "My Auto Parts",
+      "my_ads": "My Ads",
+      "favorites": "Favorites",
+      "logout": "Logout"
+    }
+  },
+  "login_page": {
+    "breadcrumb": {
+      "home": "Home",
+      "login": "Login"
+    },
+    "login_form": {
+      "title": "Login",
+      "phone_or_email": "Phone or Email",
+      "phone_placeholder": "+99365999990",
+      "email_placeholder": "email@your-email.tm",
+      "login_button": "Login",
+      "agreement": "By logging in, I confirm that I have read and agree to the TMCARS User Agreement",
+      "forgot_password": "Forgot password?",
+      "register": "Register"
+    },
+    "errors": {
+      "invalid_phone": "Invalid phone number",
+      "invalid_email": "Invalid email address",
+      "required": "This field is required",
+      "login_failed": "Login failed. Please check your phone/email or password."
+    }
+  }
+}
