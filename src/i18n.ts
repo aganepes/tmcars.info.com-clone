@@ -20,7 +20,6 @@ i18n
         translation: en
       }
     },
-    lng: 'tm',
     fallbackLng: 'tm',
     interpolation: {
       escapeValue: false

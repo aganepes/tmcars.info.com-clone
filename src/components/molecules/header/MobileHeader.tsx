@@ -21,13 +21,13 @@ const MobilHeader = () => {
             <Menu className="h-6 w-6" />
           </Button>
         </SheetTrigger>
-        <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+        <SheetContent side="right" className="w-75 sm:w-100">
           <SheetHeader>
             <SheetTitle className="flex items-center gap-2">
-              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-r from-emerald-600 via-yellow-500 to-red-600 text-white font-bold">
+              <div className="flex h-8 w-8 items-center justify-center rounded-full bg-linear-to-r from-emerald-600 via-yellow-500 to-red-600 text-white font-bold">
                 T
               </div>
-              <span className="bg-gradient-to-r from-emerald-600 via-yellow-500 to-red-600 bg-clip-text text-transparent">
+              <span className="bg-linear-to-r from-emerald-600 via-yellow-500 to-red-600 bg-clip-text text-transparent">
                 Türkmenistan
               </span>
             </SheetTitle>

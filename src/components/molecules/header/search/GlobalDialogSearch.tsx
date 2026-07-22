@@ -51,7 +51,7 @@ export const GlobalDialogSearch: React.FC = () => {
               placeholder={t("header.search.placeholder")}
               value={searchQuery}
               onChange={handleSearchChange}
-              className="w-full rounded-full pl-9 pr-4 py-2"
+              className="w-full rounded-full pl-9 pr-4 py-2  focus-visible:ring-1"
             />
           </div>
           <DialogDescription>

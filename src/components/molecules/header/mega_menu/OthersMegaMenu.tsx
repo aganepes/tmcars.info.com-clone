@@ -408,7 +408,7 @@ const OthersMegaMenu: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <div className="w-3xl max-h-[350px] overflow-y-scroll scrollbar-none p-4 grid grid-cols-5 gap-3">
+    <div className="w-3xl max-h-87.5 overflow-y-scroll scrollbar-none p-4 grid grid-cols-5 gap-3">
       {categoriesData.map((block, idx) => (
         <div key={idx} className="flex flex-col gap-1.5">
           <a

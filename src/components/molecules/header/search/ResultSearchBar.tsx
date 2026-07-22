@@ -13,11 +13,11 @@ const results = [
   { id: 10, name: "dastawşik", category: "Объявления" },
 ];
 
-type propType = { query: string; onClose: () => void} //; ref: React.RefObject<null> };
+type propType = { query: string; onClose: () => void}
 
 const ResultSearchBar: React.FC<propType> = ({ query, onClose }) => {
 
-  const filteredResults = query
+  const filteredResults = query.length > 2
     ? results.filter(r =>
       r.name.toLowerCase().includes(query.toLowerCase()) ||
       r.category.toLowerCase().includes(query.toLowerCase())
@@ -40,7 +40,7 @@ const ResultSearchBar: React.FC<propType> = ({ query, onClose }) => {
           >
             <SearchIcon className="text-sidebar-primary w-4 h-4 mt-1" />
             <div className="flex flex-col">
-              <span>{result.name}</span>
+              <span className="text-foreground">{result.name}</span>
               <span
                 className="text-xs text-muted-foreground"
               >
