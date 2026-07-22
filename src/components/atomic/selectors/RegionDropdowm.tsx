@@ -2,7 +2,7 @@ import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
-  DropdownMenuTrigger,
+  DropdownMenuTrigger
 } from "@/components/ui/dropdown-menu";
 import { ChevronDown, MapPin } from "lucide-react";
 import { useTranslation } from 'react-i18next';
@@ -19,12 +19,12 @@ const RegionDropdowm = () => {
         <span>{t(`header.location.${regionId}`)}</span>
         <ChevronDown className="h-3 w-3" />
       </DropdownMenuTrigger>
-      <DropdownMenuContent className="w-40 p-2 border">
+      <DropdownMenuContent className="w-40">
         {RegionData.map((region) => (
           <DropdownMenuItem
             key={region.id}
             onClick={() => changeRegion(region.id)}
-            className={`cursor-pointer rounded-lg px-3 py-2 ${regionId === region.id
+            className={`cursor-pointer px-3 py-2 ${regionId === region.id
               ? "bg-gray-100 dark:bg-background text-amber-600 dark:text-amber-500"
               : ""
               }`}
@@ -35,7 +35,7 @@ const RegionDropdowm = () => {
           </DropdownMenuItem>
         ))}
       </DropdownMenuContent>
-    </DropdownMenu >
+    </DropdownMenu>
   )
 }
 

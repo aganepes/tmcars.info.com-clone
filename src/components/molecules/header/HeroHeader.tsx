@@ -10,7 +10,7 @@ import DateHeader from "@/components/atomic/headers/DatePicker";
 
 const MacroHeader = () => {
   return (
-      <div className="max-[860px]:hidden flex gap-3 h-20 max-w-7xl items-center justify-between px-2 lg:px-6 border-b">
+      <div className="max-[860px]:hidden flex gap-3 h-20 w-full max-w-7xl items-center justify-between px-2 lg:px-6 border-b">
         {/* Region & Language */}
         <div className="flex items-baseline gap-3 text-sm">
           <RegionDropdowm/>

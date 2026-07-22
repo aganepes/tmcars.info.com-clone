@@ -23,12 +23,12 @@ const LanguagesDropdown = () => {
           <span>{t('header.language')}</span>
           <ChevronDown className="h-3 w-3" />
       </DropdownMenuTrigger>
-      <DropdownMenuContent className="w-40 border">
+      <DropdownMenuContent className="w-36">
         {languages.map((lang) => (
           <DropdownMenuItem
             key={lang.value}
             onClick={() => i18n.changeLanguage(lang.value)}
-            className={`cursor-pointer rounded-lg px-3 py-2 ${lang.value === i18n.language
+            className={`cursor-pointer rounded-sm px-3 py-2 ${lang.value === i18n.language
               ? "bg-gray-100 dark:bg-background text-amber-600 dark:text-amber-500"
               : ""
               }`}
