@@ -15,7 +15,6 @@ const languages = [
 
 const LanguagesDropdown = () => {
   const { t, i18n } = useTranslation();
-  console.log(i18n.language)
   return (
     <DropdownMenu>
       <DropdownMenuTrigger className="flex items-center gap-1 px-2 py-1 text-sm font-medium hover:cursor-pointer">
