@@ -52,8 +52,8 @@ export const Footer: React.FC = () => {
   const { t } = useTranslation();
 
   return (
-    <footer className="bg-brand-footer text-slate-300 w-full pt-12 pb-6 px-4 md:px-8 text-sm">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+    <footer className="bg-brand-footer text-slate-300 w-full text-sm">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pt-12 pb-6 px-4 md:px-8 ">
         
         {FOOTER_SECTIONS.map((section, idx) => (
           <FooterSection key={idx} section={section} />
@@ -64,7 +64,7 @@ export const Footer: React.FC = () => {
       </div>
 
       {/* Copyright */}
-      <div className="border-t border-border/50 pt-6 text-center text-xs text-ring">
+      <div className="border-t border-border/50 pt-4 text-center text-xs text-ring">
         <p>{t("footer.bottom.rights")}</p>
       </div>
     </footer>

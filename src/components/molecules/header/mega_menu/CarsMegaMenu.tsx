@@ -11,6 +11,7 @@ import vwBrand from "@/assets/brand/volkswagen.png";
 import chevroletBrand from "@/assets/brand/chevrolet.png";
 import mazdaBrand from "@/assets/brand/mazda.png";
 import infinitiBrand from "@/assets/brand/infiniti.png";
+import { Link } from "react-router-dom";
 
 interface BrandItem {
   name: string;
@@ -99,21 +100,21 @@ const CarsMegaMenu: React.FC = () => {
     <div className="w-3xl p-4 flex gap-8">
       
       <div className="w-1/4 flex flex-col gap-2 border-r border-border pr-8">
-        <a
-          href="cars/all"
+        <Link
+          to="cars/all"
           className="font-semibold text-base mb-2 hover:text-primary transition-all duration-300"
         >
           {t("header.mega_menu.cars.title", "Awtomobiller")}
-        </a>
+        </Link>
 
         {categories.map((cat, index) => (
-          <a
+          <Link
             key={index}
-            href={cat.link}
+            to={cat.link}
             className="text-sm text-foreground hover:text-primary transition-all duration-300"
           >
             {t(cat.key)}
-          </a>
+          </Link>
         ))}
       </div>
 
@@ -121,9 +122,9 @@ const CarsMegaMenu: React.FC = () => {
       
         <div className="flex items-center gap-1 justify-between pb-1 border-b border-border">
           {topBrands.map((brand, idx) => (
-            <a
+            <Link
               key={idx}
-              href={brand.link}
+              to={brand.link}
               className="pb-1 mb-2 border-b border-transparent hover:border-foreground transition duration-300"
               title={brand.alt}
             >
@@ -132,7 +133,7 @@ const CarsMegaMenu: React.FC = () => {
                 alt={brand.alt}
                 className="h-10"
               />
-            </a>
+            </Link>
           ))}
         </div>
 
@@ -140,9 +141,9 @@ const CarsMegaMenu: React.FC = () => {
           {brandsList.map((column, colIdx) => (
             <div key={colIdx} className="flex flex-col gap-1.5">
               {column.map((brand, brandIdx) => (
-                <a
+                <Link
                   key={brandIdx}
-                  href={brand.link}
+                  to={brand.link}
                   className="flex justify-between items-center group cursor-pointer"
                 >
                   <span className="text-xs  font-medium group-hover:text-primary  transition duration-150">
@@ -151,7 +152,7 @@ const CarsMegaMenu: React.FC = () => {
                   <span className="text-ring text-sm font-mono">
                     {brand.count}
                   </span>
-                </a>
+                </Link>
               ))}
             </div>
           ))}

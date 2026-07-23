@@ -1,20 +1,17 @@
-import React from 'react'
-import Header from './Header';
-import Footer from './Footer';
-import { Outlet } from 'react-router-dom';
+import Header from "./Header";
+import Footer from "./Footer";
+import { Outlet } from "react-router-dom";
 
 function RootLayout() {
   return (
-    <>
+    <div className="bg-secondary shadow-2xl shadow-muted-foreground">
       <Header />
       <main className="flex-1">
-        <div className="container py-6">
-          <Outlet />
-        </div>
+        <Outlet />
       </main>
       <Footer />
-    </>
-  )
+    </div>
+  );
 }
 
 export default RootLayout;

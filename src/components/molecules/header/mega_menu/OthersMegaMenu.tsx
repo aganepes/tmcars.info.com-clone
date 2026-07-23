@@ -1,5 +1,6 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 interface SubCategoryItem {
   key: string;
@@ -411,22 +412,22 @@ const OthersMegaMenu: React.FC = () => {
     <div className="w-3xl max-h-87.5 overflow-y-scroll scrollbar-none p-4 grid grid-cols-5 gap-3">
       {categoriesData.map((block, idx) => (
         <div key={idx} className="flex flex-col gap-1.5">
-          <a
-            href={block.titleLink}
+          <Link
+            to={block.titleLink}
             className="font-semibold text-sm line-clamp-2 hover:text-primary transition-all duration-300"
           >
             {t(block.titleKey, block.titleFallback)}
-          </a>
+          </Link>
 
           <div className="flex flex-col gap-1">
             {block.items.map((subItem, subIdx) => (
-              <a
+              <Link
                 key={subIdx}
-                href={subItem.link}
+                to={subItem.link}
                 className="text-xs line-clamp-2 font-medium hover:text-primary  transition duration-150 leading-relaxed"
               >
                 {t(subItem.key, subItem.fallback)}
-              </a>
+              </Link>
             ))}
           </div>
         </div>

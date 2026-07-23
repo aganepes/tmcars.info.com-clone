@@ -11,6 +11,7 @@ import cranesBody from "@/assets/body/crane.png";
 import excavatorsBody from "@/assets/body/dredge.png";
 import bulldozersBody from "@/assets/body/bulldozers.png";
 import municipalBody from "@/assets/body/municipal.png";
+import { Link } from "react-router-dom";
 
 interface TechItem {
   key: string;
@@ -109,21 +110,21 @@ const SpestehnikaMegaMenu: React.FC = () => {
   return (
     <div className="w-3xl p-4 flex gap-8">
       <div className="w-1/4 flex flex-col gap-2 border-r border-border pr-8">
-        <a
-          href="cars/all"
+        <Link
+          to="cars/all"
           className="font-semibold text-base mb-2 hover:text-primary transition-all duration-300"
         >
           {t("header.mega_menu.cars.title", "Awtomobiller")}
-        </a>
+        </Link>
 
         {leftCategories.map((cat, index) => (
-          <a
+          <Link
             key={index}
-            href={cat.link}
+            to={cat.link}
             className="text-sm text-foreground hover:text-primary transition-all duration-300"
           >
             {t(cat.key)}
-          </a>
+          </Link>
         ))}
       </div>
 
@@ -131,9 +132,9 @@ const SpestehnikaMegaMenu: React.FC = () => {
         {techColumns.map((column, colIdx) => (
           <div key={colIdx} className="flex flex-col gap-12">
             {column.map((item, itemIdx) => (
-              <a
+              <Link
                 key={itemIdx}
-                href={item.link}
+                to={item.link}
                 className="flex flex-col items-center text-center group transition duration-200"
               >
                 <div className="h-16 flex items-center justify-center mb-4 transition-transform duration-200 group-hover:scale-105">
@@ -146,7 +147,7 @@ const SpestehnikaMegaMenu: React.FC = () => {
                 <span className="text-xs font-medium group-hover:text-primary transition-colors duration-150 line-clamp-2 px-1 h-8">
                   {t(item.key, item.fallback)}
                 </span>
-              </a>
+              </Link>
             ))}
           </div>
         ))}

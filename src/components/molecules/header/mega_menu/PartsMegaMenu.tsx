@@ -7,6 +7,7 @@ import accessoriesImg from "@/assets/parts/accessories.jpg";
 import partsImg from "@/assets/parts/parts.jpg";
 import wheelsImg from "@/assets/parts/wheels.jpg";
 import oilsImg from "@/assets/parts/oils.jpg";
+import { Link } from "react-router-dom";
 
 interface ServiceItem {
   key: string;
@@ -106,29 +107,29 @@ const PartsMegaMenu: React.FC = () => {
   return (
     <div className="w-3xl p-4 flex gap-8">
       <div className="w-1/4 flex flex-col gap-2 border-r border-border pr-8">
-        <a
-          href="services/all"
+        <Link
+          to="services/all"
           className="font-semibold text-base mb-2 hover:text-primary transition-all duration-300"
         >
           {t("header.mega_menu.parts.title", "Hyzmatlar")}
-        </a>
+        </Link>
 
         {servicesList.map((service, index) => (
-          <a
+          <Link
             key={index}
-            href={service.link}
+            to={service.link}
             className="text-sm text-foreground hover:text-primary transition-all duration-300"
           >
             {t(service.key, service.fallback)}
-          </a>
+          </Link>
         ))}
       </div>
 
       <div className="w-3/4 grid grid-cols-3 gap-6 items-center">
         {partCards.map((card, idx) => (
-          <a
+          <Link
             key={idx}
-            href={card.link}
+            to={card.link}
             className="flex flex-col items-center group transition duration-300"
           >
             
@@ -141,7 +142,7 @@ const PartsMegaMenu: React.FC = () => {
             <span className="text-xs font-medium group-hover:text-primary transition-colors duration-300 text-center">
               {t(card.key, card.fallback)}
             </span>
-          </a>
+          </Link>
         ))}
       </div>
     </div>

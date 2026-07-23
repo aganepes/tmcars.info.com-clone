@@ -1,38 +1,73 @@
-import { Link } from 'react-router-dom';
-import { Button } from '@/components/ui/button';
-import { Card, CardContent } from '@/components/ui/card';
-import { Car, ChevronRight } from 'lucide-react';
+import Ads from "@/components/atomic/Ads";
+import BusinessProfileCard from "@/components/atomic/cards/BusinessProfileCard";
+import PostCard from "@/components/atomic/cards/PostCard";
+import { NewsCategories } from "@/components/molecules/NewsCategories";
+import { postsData, businessProfilesData } from "@/data/cards";
+import { useState } from "react";
+import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom";
 
 function Home() {
-  return (<div className="space-y-6">
-      <div className="flex items-center justify-between">
-        <h1 className="text-2xl font-bold">Новые автомобили</h1>
-        <Link to="/cars">
-          <Button variant="link" className="gap-1">
-            Все <ChevronRight className="h-4 w-4" />
-          </Button>
-        </Link>
+  const { t } = useTranslation();
+  const [activePostCategory, setActivePostCategory] = useState("latest");
+  const [posts, setPosts] = useState(postsData.slice(0, 4));
+
+  const handlePostCategory = (id: string) => {
+    setActivePostCategory(id);
+    const filteredPosts =
+      id === "latest" || id === "all"
+        ? postsData.slice(0, 4)
+        : postsData.filter((post) => post.category === id);
+    setPosts(filteredPosts);
+  };
+
+  return (
+    <div className="p-8 w-full">
+      <div>
+        <div className="w-full flex flex-wrap gap-6 items-center justify-between mb-8">
+          <Link to="/posts/all" className="text-xl font-bold text-foreground">
+            {t("home_page.news.title")}
+          </Link>
+          <NewsCategories
+            defaultActiveId={activePostCategory}
+            onCategoryChange={handlePostCategory}
+          />
+        </div>
+
+        {/* news */}
+        <div className="grid grid-cols-1 justify-items-center sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          {posts.map((post) => (
+            <PostCard
+              key={post.id}
+              image={post.image}
+              dateText={post.dateText}
+              title={post.title}
+              link={post.link}
+            />
+          ))}
+        </div>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {[1, 2, 3, 4].map((i) => (
-          <Card key={i} className="overflow-hidden">
-            <div className="aspect-[4/3] bg-muted flex items-center justify-center">
-              <Car className="h-12 w-12 text-muted-foreground/30" />
-            </div>
-            <CardContent className="p-4">
-              <h3 className="font-semibold">Toyota Camry 2022</h3>
-              <p className="text-xl font-bold text-primary">45,000 TMT</p>
-              <Link to={`/cars/${i}`}>
-                <Button variant="outline" size="sm" className="mt-2 w-full">
-                  Подробнее
-                </Button>
-              </Link>
-            </CardContent>
-          </Card>
-        ))}
+      {/* ads */}
+      <Ads/>
+
+      {/* BiznesProfile */}
+      <div >
+        <h2 className="text-xl font-bold text-foreground mt-4 mb-4">{t('home_page.news.business.title')}</h2>
+        <div className="grid grid-cols-1 justify-items-center sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          {businessProfilesData.slice(-4).map((profile) => (
+            <BusinessProfileCard
+              key={profile.id}
+              logo={profile.logo}
+              title={profile.title}
+              description={profile.description}
+              link={profile.link}
+            />
+          ))}
+        </div>
       </div>
-    </div>)
+    </div>
+  );
 }
 
-export default Home
+export default Home;
